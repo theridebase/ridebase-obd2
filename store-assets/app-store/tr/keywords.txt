@@ -1,0 +1,1 @@
+motosiklet,OBD,arıza,tanılama,DTC,bluetooth,ELM327,tarama,moto,ECU

@@ -1,0 +1,234 @@
+{
+  "@@locale": "en",
+
+  "appName": "Ridebase Moto-Diag",
+  "connecting": "Connecting...",
+  "waitingForHardwareConnection": "Waiting for hardware connection...",
+  "selectAndConnectDevice": "Select and Connect Device",
+  "selectAndConnectDeviceMock": "Select and Connect Device (Mock Mode)",
+  "performanceTest": "Performance Test (0-100 km/h)",
+
+  "selectDeviceMockMode": "Select Device (Home Mock Mode)",
+  "searchingSimulatedObdDevice": "Searching for a simulated OBD device...",
+  "compatibleDevicesFound": "Compatible Devices Found",
+  "mockObdDeviceName": "OBDLink ELM327 (Simulation)",
+  "singleTapSimulatedConnection": "Tap Once to Simulate Connection",
+
+  "dashboard": "Dashboard",
+  "diagnostics": "Diagnostics",
+  "liveData": "Live Data",
+  "graph": "Graph",
+  "garage": "Garage",
+
+  "liveDataStream": "Live Data Stream",
+  "engineRpm": "Engine RPM",
+  "vehicleSpeed": "Vehicle Speed",
+  "temperature": "Temperature",
+  "throttlePosition": "Throttle Position (TPS)",
+  "batteryVoltage": "Battery Voltage",
+  "engineLoad": "Engine Load",
+  "intakeAirTemperature": "Intake Air Temperature",
+  "manifoldPressure": "Manifold Pressure",
+  "ignitionTiming": "Ignition Timing",
+
+  "readChassis": "Read VIN",
+  "readFaultCodes": "Read Faults",
+  "clearFaultCodes": "Clear Faults",
+
+  "exportDataAsJson": "Export Data as JSON",
+  "noDataToExport": "There is no data to export yet!",
+  "preparingJsonFile": "Preparing the JSON file...",
+  "jsonExportSuccessful": "Export successful!\n{filePath}",
+  "@jsonExportSuccessful": {
+    "description": "Shown when JSON data is exported successfully",
+    "placeholders": {
+      "filePath": {
+        "type": "String"
+      }
+    }
+  },
+
+  "readingVin": "Reading the VIN...",
+  "vinNumber": "VIN",
+  "readingFaultCodes": "Reading fault codes...",
+  "noFaultCodesFound": "No fault codes were found in the vehicle.",
+  "foundFaultCodes": "Found codes:\n{codes}",
+  "@foundFaultCodes": {
+    "description": "Displays fault codes returned by the vehicle",
+    "placeholders": {
+      "codes": {
+        "type": "String"
+      }
+    }
+  },
+
+  "faultScan": "Fault Scan",
+  "clearingFaultCodes": "Clearing fault codes...",
+  "faultCodeClearing": "Clear Fault Codes",
+  "faultCodesCleared": "Fault codes were cleared successfully!",
+  "operationFailedOrUnsupported": "The operation failed or is not supported.",
+  "ok": "OK",
+  "connectToViewLiveData": "Connect to the device to view live data.",
+  "waitingForVehicleData": "Waiting for data from the vehicle...",
+
+  "diagnosticTitle": "Diagnostics (DTC)",
+  "noConnection": "No Connection",
+  "connectFromDashboardForDiagnostics": "Please connect to the device from the Dashboard before running a diagnostic scan.",
+  "electronicControlUnit": "Electronic Control Unit (ECU)",
+  "scanningSystem": "Scanning the system, please wait...",
+  "scanCompleted": "Scan completed.",
+  "startScanToViewFaultRecords": "Start a scan to view fault records.",
+  "scanning": "Scanning...",
+  "scanSystem": "Scan System",
+  "noScanPerformedYet": "No scan has been performed yet.",
+  "systemCleanNoFaults": "System Clean! No Faults Found.",
+
+  "multipleCylinderMisfire": "Multiple Cylinder Misfire",
+  "multipleCylinderMisfireDescription": "Random misfires were detected in the engine. Check the spark plugs or ignition coils.",
+  "intakeAirTemperatureSensorFault": "Intake Air Temperature Sensor",
+  "intakeAirTemperatureSensorFaultDescription": "A high input signal was detected in the IAT sensor circuit.",
+  "injectorCircuitFault": "Injector Circuit Fault",
+  "injectorCircuitFaultDescription": "An open or short circuit was detected in the cylinder injector circuit.",
+
+  "unknownFaultCode": "Unknown Fault Code",
+  "unknownFaultCodeDescription": "Undefined fault code. Refer to the service manual.",
+  "scanFailed": "Scan failed. Check the ECU connection.",
+  "faultCodesClearedSuccessfully": "Fault codes were successfully cleared from the ECU memory!",
+  "faultCodesCouldNotBeCleared": "The codes could not be cleared. Try again with the engine off and the ignition switched on.",
+
+  "download": "Download",
+  "share": "Share",
+  "clearErrorCodes": "Clear Fault Codes",
+  "connectedVehicle": "Connected Vehicle",
+  "retrievedFromObdSystem": "Retrieved from the OBD System",
+  "reportDownloaded": "Report downloaded! You can open it from notifications.",
+
+  "systemOnline": "System Online",
+  "hardwareInformation": "Hardware Information",
+  "vinLabel": "VIN",
+  "ecuVersion": "ECU Version",
+  "connectionType": "Connection Type",
+  "obdTwoStandard": "OBD-II Standard",
+  "bluetoothSpp": "Bluetooth SPP",
+  "applicationSettings": "Application Settings",
+  "darkMode": "Dark Mode",
+  "darkModeDescription": "Use the application with the dark theme.",
+  "voiceAssistant": "Voice Assistant",
+  "voiceAssistantDescription": "Enable audible vehicle warnings.",
+  "languageSetting": "Language",
+  "querying": "Querying...",
+  "vinCouldNotBeRead": "Could not be read (No connection)",
+
+  "performanceTestTitle": "0-100 km/h Performance Test",
+  "vehicleStoppedTestCancelled": "The vehicle stopped. The test was cancelled.",
+  "performanceTestReadyMessage": "READY WHILE THE VEHICLE IS STOPPED (SPEED: 0)\nThe timer will start when you begin moving.",
+  "performanceTestRunningMessage": "TEST IN PROGRESS!\nKeep accelerating!",
+  "performanceTestFinishedMessage": "TEST COMPLETED!\nThe result has been recorded.",
+  "currentSpeedTitle": "CURRENT SPEED",
+  "kilometersPerHour": "km/h",
+  "zeroToHundredTime": "0-100 TIME",
+  "topSpeedTitle": "TOP SPEED",
+  "resetTest": "Reset",
+  "secondsValue": "{value} sec",
+  "@secondsValue": {
+    "description": "Displays elapsed time in seconds",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+
+  "telemetryCharts": "Telemetry Charts",
+  "connectFromDashboardForTelemetry": "Please connect to the device from the Dashboard to view live telemetry charts.",
+  "collectingChartData": "Collecting chart data...",
+  "engineRpmChartTitle": "Engine RPM",
+  "vehicleSpeedChartTitle": "Vehicle Speed (km/h)",
+
+  "rpmValue": "{value} RPM",
+  "@rpmValue": {
+    "description": "Engine RPM value",
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+
+  "speedValue": "{value} km/h",
+  "@speedValue": {
+    "description": "Vehicle speed value",
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+
+  "temperatureValue": "{value} °C",
+  "@temperatureValue": {
+    "description": "Temperature value",
+    "placeholders": {
+      "value": {
+        "type": "num"
+      }
+    }
+  },
+
+  "voltageValue": "{value} V",
+  "@voltageValue": {
+    "description": "Voltage value",
+    "placeholders": {
+      "value": {
+        "type": "num"
+      }
+    }
+  },
+
+  "percentageValue": "{value}%",
+  "@percentageValue": {
+    "description": "Percentage value",
+    "placeholders": {
+      "value": {
+        "type": "num"
+      }
+    }
+  },
+
+  "pressureValue": "{value} kPa",
+  "@pressureValue": {
+    "description": "Pressure value",
+    "placeholders": {
+      "value": {
+        "type": "num"
+      }
+    }
+  },
+
+  "degreeValue": "{value}°",
+  "@degreeValue": {
+    "description": "Angle value in degrees",
+    "placeholders": {
+      "value": {
+        "type": "num"
+      }
+    }
+  },
+
+  "analyzeWithAiAssistant": "Analyze with AI Assistant",
+
+  "aiDiagnosisTitle": "Predictive Maintenance & AI Diagnosis",
+  "aiDiagnosisDescription": "Raw OBD2 data is processed with thermodynamic models and converted to synthetic features for anomaly detection with TFLite.",
+  "aiStartAnalysis": "Start Predictive Analysis",
+  "aiAnalyzing": "AI Model Running...",
+  "aiDerivedMetrics": "Derived Synthetic Metrics",
+  "aiSyntheticMaf": "Synthetic MAF",
+  "aiInstantFuel": "Instant Fuel",
+  "aiCo2Emission": "CO2 Emission",
+  "aiEffortRatio": "Effort Ratio",
+  "aiFaultNormal": "Normal",
+  "aiFaultAlternator": "Alternator Fault",
+  "aiFaultVacuumLeak": "Vacuum Leak",
+  "aiFaultIdleMisfire": "Idle Misfire",
+  "aiFaultUnknown": "Unknown Fault"
+}

@@ -1,0 +1,69 @@
+🏍️ Motosikletinizin sırrını çözün — Bluetooth ile anında bağlanın, arızaları okuyun, gerçek zamanlı verileri takip edin.
+
+Moto-Diag, ELM327 tabanlı Bluetooth OBD-II adaptörüyle motosikletinize bağlanarak profesyonel düzeyde tanılama yapmanızı sağlar. Pahalı servislere gitmeden önce ne olduğunu öğrenin.
+
+─────────────────────────────────
+🔧 TEMEL ÖZELLİKLER
+─────────────────────────────────
+
+🔌 Bluetooth OBD-II Bağlantısı
+ELM327 uyumlu adaptörünüzle saniyeler içinde bağlanın. Kablo yok, komplikasyon yok.
+
+🛠️ DTC Hata Kodu Tarama
+ECU hata kodlarını okuyun, açıklamalarını ve olası nedenlerini görün. Sorun çözüldüğünde kodları temizleyin.
+
+📊 Canlı Veri Akışı
+Gerçek zamanlı olarak takip edin:
+• Motor RPM
+• Araç hızı
+• Motor sıcaklığı
+• Gaz kelebeği konumu (TPS)
+• Akü voltajı
+• Motor yükü
+• Emme havası sıcaklığı
+• Manifold basıncı
+• Ateşleme zamanlaması
+
+📈 Telemetri Grafikleri
+RPM ve hız verilerini canlı grafiklerle görselleştirin.
+
+⚡ 0-100 km/h Performans Testi
+Motosikletinizin gerçek ivmelenme süresini ölçün. Timer araç hareket ettiğinde otomatik başlar.
+
+🤖 AI Arıza Analizi
+Yerleşik TensorFlow yapay zeka modeli, arıza kodlarını analiz ederek olası nedenler ve çözümler önerir — internet gerekmez.
+
+🔊 Sesli Asistan
+Kritik uyarıları sesli olarak alın. Gözleriniz yolda kalsın.
+
+📄 PDF Rapor Oluşturma
+Tanılama sonuçlarını profesyonel PDF raporlarına dönüştürün.
+
+📤 Veri Paylaşımı
+JSON formatında dışa aktarın veya doğrudan paylaşın.
+
+🌙 Karanlık / Aydınlık Tema
+
+🌐 Türkçe ve İngilizce Arayüz
+
+─────────────────────────────────
+📦 GEREKSİNİMLER
+─────────────────────────────────
+
+• OBD-II portuna sahip motosiklet (2000+ model çoğu EFI motosiklet)
+• ELM327 Bluetooth OBD-II adaptörü
+• iOS 14 veya üzeri iPhone
+
+─────────────────────────────────
+💡 NEDEN MOTO-DIAG?
+─────────────────────────────────
+
+Tamamen ÜCRETSİZ. Servise gitmeden önce motosikletinizin sağlığını kendiniz kontrol edin. Sadece bir hata kodu okutmak için servise para bırakmayın.
+
+─────────────────────────────────
+⚠️ ÖNEMLİ NOT
+─────────────────────────────────
+
+OBD-II protokolünü destekleyen motosikletlerle çalışır. Tüm marka ve modeller desteklenmeyebilir. ELM327 adaptörünüzün Bluetooth SPP desteği olması gerekmektedir.
+
+Geliştirici: Ridebase

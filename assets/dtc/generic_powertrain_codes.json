@@ -1,0 +1,601 @@
+{
+  "P0030": {
+    "title_tr": "Oksijen Sensörü Isıtıcı Kontrol Devresi Arızası - Bank 1 Sensör 1",
+    "title_en": "Heated Oxygen Sensor Heater Control Circuit Malfunction - Bank 1 Sensor 1",
+    "description_tr": "Bank 1 Sensör 1 ısıtmalı oksijen sensörünün ısıtıcı kontrol devresinde arıza algılandı. Sensör ısıtıcısı, soket, kablolama, sigorta veya kontrol devresi kontrol edilmelidir.",
+    "description_en": "A fault was detected in the heater control circuit of the Bank 1 Sensor 1 heated oxygen sensor. Check the sensor heater, connector, wiring, fuse and control circuit.",
+    "color": "orange"
+  },
+  "P0031": {
+    "title_tr": "Oksijen Sensörü Isıtıcı Kontrol Devresi Düşük - Bank 1 Sensör 1",
+    "title_en": "Heated Oxygen Sensor Heater Control Circuit Low - Bank 1 Sensor 1",
+    "description_tr": "Bank 1 Sensör 1 oksijen sensörü ısıtıcı kontrol devresinde beklenenden düşük sinyal algılandı.",
+    "description_en": "A lower than expected signal was detected in the Bank 1 Sensor 1 oxygen sensor heater control circuit.",
+    "color": "orange"
+  },
+  "P0032": {
+    "title_tr": "Oksijen Sensörü Isıtıcı Kontrol Devresi Yüksek - Bank 1 Sensör 1",
+    "title_en": "Heated Oxygen Sensor Heater Control Circuit High - Bank 1 Sensor 1",
+    "description_tr": "Bank 1 Sensör 1 oksijen sensörü ısıtıcı kontrol devresinde beklenenden yüksek sinyal algılandı.",
+    "description_en": "A higher than expected signal was detected in the Bank 1 Sensor 1 oxygen sensor heater control circuit.",
+    "color": "orange"
+  },
+  "P0036": {
+    "title_tr": "Oksijen Sensörü Isıtıcı Kontrol Devresi Arızası - Bank 1 Sensör 2",
+    "title_en": "Heated Oxygen Sensor Heater Control Circuit Malfunction - Bank 1 Sensor 2",
+    "description_tr": "Bank 1 Sensör 2 ısıtmalı oksijen sensörünün ısıtıcı kontrol devresinde arıza algılandı.",
+    "description_en": "A fault was detected in the heater control circuit of the Bank 1 Sensor 2 heated oxygen sensor.",
+    "color": "orange"
+  },
+  "P0037": {
+    "title_tr": "Oksijen Sensörü Isıtıcı Kontrol Devresi Düşük - Bank 1 Sensör 2",
+    "title_en": "Heated Oxygen Sensor Heater Control Circuit Low - Bank 1 Sensor 2",
+    "description_tr": "Bank 1 Sensör 2 oksijen sensörü ısıtıcı kontrol devresinde beklenenden düşük sinyal algılandı.",
+    "description_en": "A lower than expected signal was detected in the Bank 1 Sensor 2 oxygen sensor heater control circuit.",
+    "color": "orange"
+  },
+  "P0038": {
+    "title_tr": "Oksijen Sensörü Isıtıcı Kontrol Devresi Yüksek - Bank 1 Sensör 2",
+    "title_en": "Heated Oxygen Sensor Heater Control Circuit High - Bank 1 Sensor 2",
+    "description_tr": "Bank 1 Sensör 2 oksijen sensörü ısıtıcı kontrol devresinde beklenenden yüksek sinyal algılandı.",
+    "description_en": "A higher than expected signal was detected in the Bank 1 Sensor 2 oxygen sensor heater control circuit.",
+    "color": "orange"
+  },
+  "P0100": {
+    "title_tr": "MAF Sensörü Devre Arızası",
+    "title_en": "Mass Air Flow Sensor Circuit Malfunction",
+    "description_tr": "Kütle hava akış sensörü devresinde genel bir elektriksel arıza algılandı. Sensör, soket, kablolama ve hava emiş sistemi kontrol edilmelidir.",
+    "description_en": "A general electrical fault was detected in the mass air flow sensor circuit. Check the sensor, connector, wiring and air intake system.",
+    "color": "orange"
+  },
+  "P0101": {
+    "title_tr": "MAF Sensörü Aralık / Performans Arızası",
+    "title_en": "Mass Air Flow Sensor Range / Performance",
+    "description_tr": "MAF sensöründen gelen hava akış değeri motor çalışma şartlarıyla uyumsuz veya beklenen aralığın dışındadır.",
+    "description_en": "The air flow value reported by the MAF sensor is outside the expected range or inconsistent with engine operating conditions.",
+    "color": "orange"
+  },
+  "P0102": {
+    "title_tr": "MAF Sensörü Düşük Giriş Sinyali",
+    "title_en": "Mass Air Flow Sensor Low Input",
+    "description_tr": "MAF sensörü sinyal seviyesi beklenenden düşüktür. Sensör beslemesi, şase ve kablolama kontrol edilmelidir.",
+    "description_en": "The MAF sensor signal is lower than expected. Check sensor power, ground and wiring.",
+    "color": "orange"
+  },
+  "P0103": {
+    "title_tr": "MAF Sensörü Yüksek Giriş Sinyali",
+    "title_en": "Mass Air Flow Sensor High Input",
+    "description_tr": "MAF sensörü sinyal seviyesi beklenenden yüksektir. Açık devre, kısa devre veya sensör problemi olabilir.",
+    "description_en": "The MAF sensor signal is higher than expected. An open circuit, short circuit or sensor fault may be present.",
+    "color": "orange"
+  },
+  "P0104": {
+    "title_tr": "MAF Sensörü Kesintili Sinyal",
+    "title_en": "Mass Air Flow Sensor Intermittent",
+    "description_tr": "MAF sensörü sinyali aralıklı olarak kayboluyor veya kararsızlaşıyor.",
+    "description_en": "The MAF sensor signal is intermittent or unstable.",
+    "color": "orange"
+  },
+
+  "P0105": {
+    "title_tr": "MAP / BARO Sensörü Devre Arızası",
+    "title_en": "MAP / BARO Sensor Circuit Malfunction",
+    "description_tr": "Manifold mutlak basınç veya barometrik basınç sensörü devresinde genel arıza algılandı.",
+    "description_en": "A general fault was detected in the manifold absolute pressure or barometric pressure sensor circuit.",
+    "color": "orange"
+  },
+  "P0106": {
+    "title_tr": "MAP / BARO Sensörü Aralık / Performans Arızası",
+    "title_en": "MAP / BARO Sensor Range / Performance",
+    "description_tr": "Manifold basınç değeri ECU tarafından beklenen çalışma aralığıyla uyuşmuyor.",
+    "description_en": "The manifold pressure value does not match the operating range expected by the ECU.",
+    "color": "orange"
+  },
+  "P0107": {
+    "title_tr": "MAP / BARO Sensörü Düşük Giriş Sinyali",
+    "title_en": "MAP / BARO Sensor Low Input",
+    "description_tr": "MAP veya BARO sensörü sinyal seviyesi beklenenden düşüktür.",
+    "description_en": "The MAP or BARO sensor signal is lower than expected.",
+    "color": "orange"
+  },
+  "P0108": {
+    "title_tr": "MAP / BARO Sensörü Yüksek Giriş Sinyali",
+    "title_en": "MAP / BARO Sensor High Input",
+    "description_tr": "MAP veya BARO sensörü sinyal seviyesi beklenenden yüksektir. Açık devre, soket veya sensör problemi olabilir.",
+    "description_en": "The MAP or BARO sensor signal is higher than expected. An open circuit, connector or sensor fault may be present.",
+    "color": "orange"
+  },
+  "P0109": {
+    "title_tr": "MAP / BARO Sensörü Kesintili Sinyal",
+    "title_en": "MAP / BARO Sensor Intermittent",
+    "description_tr": "MAP veya BARO sensörü sinyali aralıklı olarak kesiliyor veya kararsızlaşıyor.",
+    "description_en": "The MAP or BARO sensor signal is intermittent or unstable.",
+    "color": "orange"
+  },
+
+  "P0110": {
+    "title_tr": "IAT Sensörü Devre Arızası",
+    "title_en": "Intake Air Temperature Sensor Circuit Malfunction",
+    "description_tr": "Emme havası sıcaklık sensörü devresinde genel elektriksel arıza algılandı.",
+    "description_en": "A general electrical fault was detected in the intake air temperature sensor circuit.",
+    "color": "orange"
+  },
+  "P0111": {
+    "title_tr": "IAT Sensörü Aralık / Performans Arızası",
+    "title_en": "Intake Air Temperature Sensor Range / Performance",
+    "description_tr": "Emme havası sıcaklığı değeri beklenen çalışma aralığıyla uyuşmuyor.",
+    "description_en": "The intake air temperature value does not match the expected operating range.",
+    "color": "orange"
+  },
+  "P0112": {
+    "title_tr": "IAT Sensörü Düşük Giriş Sinyali",
+    "title_en": "Intake Air Temperature Sensor Low Input",
+    "description_tr": "Emme havası sıcaklık sensörü sinyal seviyesi beklenenden düşüktür.",
+    "description_en": "The intake air temperature sensor signal is lower than expected.",
+    "color": "orange"
+  },
+  "P0113": {
+    "title_tr": "IAT Sensörü Yüksek Giriş Sinyali",
+    "title_en": "Intake Air Temperature Sensor High Input",
+    "description_tr": "Emme havası sıcaklık sensörü sinyal seviyesi beklenenden yüksektir. Açık devre veya sensör bağlantısı kontrol edilmelidir.",
+    "description_en": "The intake air temperature sensor signal is higher than expected. Check for an open circuit or sensor connection problem.",
+    "color": "orange"
+  },
+  "P0114": {
+    "title_tr": "IAT Sensörü Kesintili Sinyal",
+    "title_en": "Intake Air Temperature Sensor Intermittent",
+    "description_tr": "Emme havası sıcaklık sensörü sinyali aralıklı olarak kayboluyor.",
+    "description_en": "The intake air temperature sensor signal is intermittent.",
+    "color": "orange"
+  },
+
+  "P0115": {
+    "title_tr": "ECT Sensörü Devre Arızası",
+    "title_en": "Engine Coolant Temperature Sensor Circuit Malfunction",
+    "description_tr": "Motor soğutma suyu sıcaklık sensörü devresinde genel arıza algılandı.",
+    "description_en": "A general fault was detected in the engine coolant temperature sensor circuit.",
+    "color": "red"
+  },
+  "P0116": {
+    "title_tr": "ECT Sensörü Aralık / Performans Arızası",
+    "title_en": "Engine Coolant Temperature Sensor Range / Performance",
+    "description_tr": "Motor sıcaklık sensöründen gelen değer beklenen sıcaklık değişimi veya çalışma aralığıyla uyuşmuyor.",
+    "description_en": "The engine coolant temperature value does not match the expected temperature change or operating range.",
+    "color": "orange"
+  },
+  "P0117": {
+    "title_tr": "ECT Sensörü Düşük Giriş Sinyali",
+    "title_en": "Engine Coolant Temperature Sensor Low Input",
+    "description_tr": "Motor soğutma suyu sıcaklık sensörü sinyal seviyesi çok düşüktür. Kısa devre, sensör veya kablolama problemi olabilir.",
+    "description_en": "The engine coolant temperature sensor signal is too low. A short circuit, sensor or wiring fault may be present.",
+    "color": "red"
+  },
+  "P0118": {
+    "title_tr": "ECT Sensörü Yüksek Giriş Sinyali",
+    "title_en": "Engine Coolant Temperature Sensor High Input",
+    "description_tr": "Motor sıcaklık sensörü sinyal seviyesi çok yüksektir. Sensör soketinin çıkması, açık devre, kablolama veya ECT sensörü arızası kontrol edilmelidir.",
+    "description_en": "The engine coolant temperature sensor signal is too high. Check for a disconnected sensor, open circuit, wiring fault or ECT sensor failure.",
+    "color": "red"
+  },
+  "P0119": {
+    "title_tr": "ECT Sensörü Kesintili Sinyal",
+    "title_en": "Engine Coolant Temperature Sensor Intermittent",
+    "description_tr": "Motor sıcaklık sensörü sinyali aralıklı olarak kesiliyor veya kararsızlaşıyor.",
+    "description_en": "The engine coolant temperature sensor signal is intermittent or unstable.",
+    "color": "orange"
+  },
+
+  "P0120": {
+    "title_tr": "Gaz Kelebeği Konum Sensörü Devre Arızası",
+    "title_en": "Throttle Position Sensor Circuit Malfunction",
+    "description_tr": "Gaz kelebeği konum sensörü devresinde genel elektriksel arıza algılandı.",
+    "description_en": "A general electrical fault was detected in the throttle position sensor circuit.",
+    "color": "red"
+  },
+  "P0121": {
+    "title_tr": "TPS Sensörü Aralık / Performans Arızası",
+    "title_en": "Throttle Position Sensor Range / Performance",
+    "description_tr": "Gaz kelebeği konum sensörü sinyali beklenen çalışma aralığıyla uyuşmuyor.",
+    "description_en": "The throttle position sensor signal does not match the expected operating range.",
+    "color": "orange"
+  },
+  "P0122": {
+    "title_tr": "TPS Sensörü Düşük Giriş Sinyali",
+    "title_en": "Throttle Position Sensor Low Input",
+    "description_tr": "Gaz kelebeği konum sensörü sinyal seviyesi beklenenden düşüktür.",
+    "description_en": "The throttle position sensor signal is lower than expected.",
+    "color": "red"
+  },
+  "P0123": {
+    "title_tr": "TPS Sensörü Yüksek Giriş Sinyali",
+    "title_en": "Throttle Position Sensor High Input",
+    "description_tr": "Gaz kelebeği konum sensörü sinyal seviyesi beklenenden yüksektir.",
+    "description_en": "The throttle position sensor signal is higher than expected.",
+    "color": "red"
+  },
+  "P0124": {
+    "title_tr": "TPS Sensörü Kesintili Sinyal",
+    "title_en": "Throttle Position Sensor Intermittent",
+    "description_tr": "Gaz kelebeği konum sensörü sinyali aralıklı olarak kayboluyor veya kararsızlaşıyor.",
+    "description_en": "The throttle position sensor signal is intermittent or unstable.",
+    "color": "orange"
+  },
+
+  "P0130": {
+    "title_tr": "Oksijen Sensörü Devre Arızası - Bank 1 Sensör 1",
+    "title_en": "Oxygen Sensor Circuit Malfunction - Bank 1 Sensor 1",
+    "description_tr": "Birinci oksijen veya lambda sensörü devresinde genel arıza algılandı.",
+    "description_en": "A general fault was detected in the primary oxygen or lambda sensor circuit.",
+    "color": "orange"
+  },
+  "P0131": {
+    "title_tr": "Oksijen Sensörü Düşük Voltaj - Bank 1 Sensör 1",
+    "title_en": "Oxygen Sensor Low Voltage - Bank 1 Sensor 1",
+    "description_tr": "Oksijen sensörü çıkış voltajı beklenenden düşüktür.",
+    "description_en": "The oxygen sensor output voltage is lower than expected.",
+    "color": "orange"
+  },
+  "P0132": {
+    "title_tr": "Oksijen Sensörü Yüksek Voltaj - Bank 1 Sensör 1",
+    "title_en": "Oxygen Sensor High Voltage - Bank 1 Sensor 1",
+    "description_tr": "Oksijen sensörü çıkış voltajı beklenenden yüksektir.",
+    "description_en": "The oxygen sensor output voltage is higher than expected.",
+    "color": "orange"
+  },
+  "P0133": {
+    "title_tr": "Oksijen Sensörü Yavaş Tepki - Bank 1 Sensör 1",
+    "title_en": "Oxygen Sensor Slow Response - Bank 1 Sensor 1",
+    "description_tr": "Oksijen sensörü hava-yakıt karışımındaki değişikliklere beklenenden yavaş tepki veriyor.",
+    "description_en": "The oxygen sensor responds too slowly to changes in the air-fuel mixture.",
+    "color": "orange"
+  },
+  "P0134": {
+    "title_tr": "Oksijen Sensörü Aktivitesi Algılanmadı",
+    "title_en": "Oxygen Sensor No Activity Detected",
+    "description_tr": "ECU oksijen sensöründen beklenen aktiviteyi algılayamadı.",
+    "description_en": "The ECU did not detect the expected activity from the oxygen sensor.",
+    "color": "orange"
+  },
+  "P0135": {
+    "title_tr": "Oksijen Sensörü Isıtıcı Devre Arızası",
+    "title_en": "Oxygen Sensor Heater Circuit Malfunction",
+    "description_tr": "Bank 1 Sensör 1 oksijen sensörü ısıtıcı devresinde arıza algılandı.",
+    "description_en": "A fault was detected in the Bank 1 Sensor 1 oxygen sensor heater circuit.",
+    "color": "orange"
+  },
+  "P0136": {
+    "title_tr": "Oksijen Sensörü Devre Arızası - Bank 1 Sensör 2",
+    "title_en": "Oxygen Sensor Circuit Malfunction - Bank 1 Sensor 2",
+    "description_tr": "İkinci oksijen sensörü devresinde genel arıza algılandı.",
+    "description_en": "A general fault was detected in the secondary oxygen sensor circuit.",
+    "color": "orange"
+  },
+  "P0137": {
+    "title_tr": "Oksijen Sensörü Düşük Voltaj - Bank 1 Sensör 2",
+    "title_en": "Oxygen Sensor Low Voltage - Bank 1 Sensor 2",
+    "description_tr": "İkinci oksijen sensörü çıkış voltajı beklenenden düşüktür.",
+    "description_en": "The secondary oxygen sensor output voltage is lower than expected.",
+    "color": "orange"
+  },
+  "P0138": {
+    "title_tr": "Oksijen Sensörü Yüksek Voltaj - Bank 1 Sensör 2",
+    "title_en": "Oxygen Sensor High Voltage - Bank 1 Sensor 2",
+    "description_tr": "İkinci oksijen sensörü çıkış voltajı beklenenden yüksektir.",
+    "description_en": "The secondary oxygen sensor output voltage is higher than expected.",
+    "color": "orange"
+  },
+  "P0140": {
+    "title_tr": "Oksijen Sensörü Aktivitesi Algılanmadı - Sensör 2",
+    "title_en": "Oxygen Sensor No Activity Detected - Sensor 2",
+    "description_tr": "ECU ikinci oksijen sensöründen beklenen aktiviteyi algılayamadı.",
+    "description_en": "The ECU did not detect the expected activity from the secondary oxygen sensor.",
+    "color": "orange"
+  },
+  "P0141": {
+    "title_tr": "Oksijen Sensörü Isıtıcı Devre Arızası - Sensör 2",
+    "title_en": "Oxygen Sensor Heater Circuit Malfunction - Sensor 2",
+    "description_tr": "İkinci oksijen sensörünün ısıtıcı devresinde arıza algılandı.",
+    "description_en": "A fault was detected in the secondary oxygen sensor heater circuit.",
+    "color": "orange"
+  },
+
+  "P0170": {
+    "title_tr": "Yakıt Düzeltme Arızası",
+    "title_en": "Fuel Trim Malfunction",
+    "description_tr": "ECU yakıt düzeltme değerlerinin beklenen sınırların dışında olduğunu algıladı.",
+    "description_en": "The ECU detected fuel trim values outside the expected limits.",
+    "color": "orange"
+  },
+  "P0171": {
+    "title_tr": "Yakıt Karışımı Çok Fakir - Bank 1",
+    "title_en": "System Too Lean - Bank 1",
+    "description_tr": "Motor hava-yakıt karışımı olması gerekenden fakir çalışıyor.",
+    "description_en": "The engine air-fuel mixture is leaner than expected.",
+    "color": "red"
+  },
+  "P0172": {
+    "title_tr": "Yakıt Karışımı Çok Zengin - Bank 1",
+    "title_en": "System Too Rich - Bank 1",
+    "description_tr": "Motor hava-yakıt karışımı olması gerekenden zengin çalışıyor.",
+    "description_en": "The engine air-fuel mixture is richer than expected.",
+    "color": "red"
+  },
+
+  "P0200": {
+    "title_tr": "Enjektör Devresi Genel Arızası",
+    "title_en": "Injector Circuit Malfunction",
+    "description_tr": "Yakıt enjektörü kontrol devrelerinden birinde genel arıza algılandı.",
+    "description_en": "A general fault was detected in one of the fuel injector control circuits.",
+    "color": "red"
+  },
+  "P0201": {
+    "title_tr": "1. Silindir Enjektör Devre Arızası",
+    "title_en": "Cylinder 1 Injector Circuit Malfunction",
+    "description_tr": "Birinci silindire ait yakıt enjektörü veya elektrik devresinde arıza algılandı.",
+    "description_en": "A fault was detected in the fuel injector or electrical circuit for cylinder 1.",
+    "color": "red"
+  },
+  "P0202": {
+    "title_tr": "2. Silindir Enjektör Devre Arızası",
+    "title_en": "Cylinder 2 Injector Circuit Malfunction",
+    "description_tr": "İkinci silindire ait yakıt enjektörü veya elektrik devresinde arıza algılandı.",
+    "description_en": "A fault was detected in the fuel injector or electrical circuit for cylinder 2.",
+    "color": "red"
+  },
+  "P0203": {
+    "title_tr": "3. Silindir Enjektör Devre Arızası",
+    "title_en": "Cylinder 3 Injector Circuit Malfunction",
+    "description_tr": "Üçüncü silindire ait yakıt enjektörü veya elektrik devresinde arıza algılandı.",
+    "description_en": "A fault was detected in the fuel injector or electrical circuit for cylinder 3.",
+    "color": "red"
+  },
+  "P0204": {
+    "title_tr": "4. Silindir Enjektör Devre Arızası",
+    "title_en": "Cylinder 4 Injector Circuit Malfunction",
+    "description_tr": "Dördüncü silindire ait yakıt enjektörü veya elektrik devresinde arıza algılandı.",
+    "description_en": "A fault was detected in the fuel injector or electrical circuit for cylinder 4.",
+    "color": "red"
+  },
+
+  "P0300": {
+    "title_tr": "Rastgele / Çoklu Silindir Ateşleme Teklemesi",
+    "title_en": "Random / Multiple Cylinder Misfire",
+    "description_tr": "ECU birden fazla silindirde veya düzensiz şekilde ateşleme teklemesi algıladı.",
+    "description_en": "The ECU detected random or multiple-cylinder misfires.",
+    "color": "red"
+  },
+  "P0301": {
+    "title_tr": "1. Silindirde Ateşleme Teklemesi",
+    "title_en": "Cylinder 1 Misfire Detected",
+    "description_tr": "ECU birinci silindirde ateşleme teklemesi algıladı.",
+    "description_en": "The ECU detected a misfire in cylinder 1.",
+    "color": "red"
+  },
+  "P0302": {
+    "title_tr": "2. Silindirde Ateşleme Teklemesi",
+    "title_en": "Cylinder 2 Misfire Detected",
+    "description_tr": "ECU ikinci silindirde ateşleme teklemesi algıladı.",
+    "description_en": "The ECU detected a misfire in cylinder 2.",
+    "color": "red"
+  },
+  "P0303": {
+    "title_tr": "3. Silindirde Ateşleme Teklemesi",
+    "title_en": "Cylinder 3 Misfire Detected",
+    "description_tr": "ECU üçüncü silindirde ateşleme teklemesi algıladı.",
+    "description_en": "The ECU detected a misfire in cylinder 3.",
+    "color": "red"
+  },
+  "P0304": {
+    "title_tr": "4. Silindirde Ateşleme Teklemesi",
+    "title_en": "Cylinder 4 Misfire Detected",
+    "description_tr": "ECU dördüncü silindirde ateşleme teklemesi algıladı.",
+    "description_en": "The ECU detected a misfire in cylinder 4.",
+    "color": "red"
+  },
+
+  "P0325": {
+    "title_tr": "Vuruntu Sensörü Devre Arızası",
+    "title_en": "Knock Sensor Circuit Malfunction",
+    "description_tr": "Vuruntu sensörü veya sensör devresinde genel arıza algılandı.",
+    "description_en": "A general fault was detected in the knock sensor or its circuit.",
+    "color": "orange"
+  },
+
+  "P0335": {
+    "title_tr": "Krank Mili Konum Sensörü A Devre Arızası",
+    "title_en": "Crankshaft Position Sensor A Circuit Malfunction",
+    "description_tr": "ECU krank mili konum sensöründen geçerli sinyal alamıyor.",
+    "description_en": "The ECU is not receiving a valid signal from the crankshaft position sensor.",
+    "color": "red"
+  },
+  "P0336": {
+    "title_tr": "Krank Sensörü Aralık / Performans Arızası",
+    "title_en": "Crankshaft Position Sensor Range / Performance",
+    "description_tr": "Krank mili konum sinyali beklenen zamanlama veya çalışma aralığıyla uyuşmuyor.",
+    "description_en": "The crankshaft position signal does not match the expected timing or operating range.",
+    "color": "red"
+  },
+
+  "P0340": {
+    "title_tr": "Eksantrik Mili Konum Sensörü A Devre Arızası",
+    "title_en": "Camshaft Position Sensor A Circuit Malfunction",
+    "description_tr": "Eksantrik mili konum sensörü devresinde arıza algılandı.",
+    "description_en": "A fault was detected in the camshaft position sensor circuit.",
+    "color": "red"
+  },
+  "P0341": {
+    "title_tr": "Eksantrik Sensörü Aralık / Performans Arızası",
+    "title_en": "Camshaft Position Sensor Range / Performance",
+    "description_tr": "Eksantrik mili konum sinyali beklenen çalışma aralığıyla uyuşmuyor.",
+    "description_en": "The camshaft position signal does not match the expected operating range.",
+    "color": "red"
+  },
+
+  "P0350": {
+    "title_tr": "Ateşleme Bobini Genel Devre Arızası",
+    "title_en": "Ignition Coil Primary / Secondary Circuit Malfunction",
+    "description_tr": "Ateşleme bobini kontrol sisteminde genel elektriksel arıza algılandı.",
+    "description_en": "A general electrical fault was detected in the ignition coil control system.",
+    "color": "red"
+  },
+  "P0351": {
+    "title_tr": "Ateşleme Bobini A Devre Arızası",
+    "title_en": "Ignition Coil A Primary / Secondary Circuit Malfunction",
+    "description_tr": "Ateşleme bobini A birincil veya ikincil devresinde arıza algılandı.",
+    "description_en": "A fault was detected in the primary or secondary circuit of ignition coil A.",
+    "color": "red"
+  },
+  "P0352": {
+    "title_tr": "Ateşleme Bobini B Devre Arızası",
+    "title_en": "Ignition Coil B Primary / Secondary Circuit Malfunction",
+    "description_tr": "Ateşleme bobini B birincil veya ikincil devresinde arıza algılandı.",
+    "description_en": "A fault was detected in the primary or secondary circuit of ignition coil B.",
+    "color": "red"
+  },
+  "P0353": {
+    "title_tr": "Ateşleme Bobini C Devre Arızası",
+    "title_en": "Ignition Coil C Primary / Secondary Circuit Malfunction",
+    "description_tr": "Ateşleme bobini C birincil veya ikincil devresinde arıza algılandı.",
+    "description_en": "A fault was detected in the primary or secondary circuit of ignition coil C.",
+    "color": "red"
+  },
+  "P0354": {
+    "title_tr": "Ateşleme Bobini D Devre Arızası",
+    "title_en": "Ignition Coil D Primary / Secondary Circuit Malfunction",
+    "description_tr": "Ateşleme bobini D birincil veya ikincil devresinde arıza algılandı.",
+    "description_en": "A fault was detected in the primary or secondary circuit of ignition coil D.",
+    "color": "red"
+  },
+
+  "P0400": {
+    "title_tr": "EGR Akış Arızası",
+    "title_en": "Exhaust Gas Recirculation Flow Malfunction",
+    "description_tr": "Egzoz gazı devridaim sisteminde beklenen akış sağlanamıyor.",
+    "description_en": "The expected exhaust gas recirculation flow could not be achieved.",
+    "color": "orange"
+  },
+  "P0401": {
+    "title_tr": "EGR Akışı Yetersiz",
+    "title_en": "Exhaust Gas Recirculation Flow Insufficient",
+    "description_tr": "ECU egzoz gazı devridaim akışının beklenenden düşük olduğunu algıladı.",
+    "description_en": "The ECU detected insufficient exhaust gas recirculation flow.",
+    "color": "orange"
+  },
+  "P0402": {
+    "title_tr": "EGR Akışı Fazla",
+    "title_en": "Exhaust Gas Recirculation Flow Excessive",
+    "description_tr": "ECU egzoz gazı devridaim akışının beklenenden yüksek olduğunu algıladı.",
+    "description_en": "The ECU detected excessive exhaust gas recirculation flow.",
+    "color": "orange"
+  },
+
+  "P0420": {
+    "title_tr": "Katalizör Verimliliği Eşik Altında",
+    "title_en": "Catalyst System Efficiency Below Threshold",
+    "description_tr": "ECU katalitik konvertör verimliliğinin beklenen seviyenin altında olduğunu algıladı.",
+    "description_en": "The ECU detected catalytic converter efficiency below the expected threshold.",
+    "color": "orange"
+  },
+
+  "P0440": {
+    "title_tr": "EVAP Sistemi Genel Arızası",
+    "title_en": "Evaporative Emission Control System Malfunction",
+    "description_tr": "Yakıt buharı kontrol sisteminde genel arıza algılandı.",
+    "description_en": "A general fault was detected in the evaporative emission control system.",
+    "color": "orange"
+  },
+  "P0441": {
+    "title_tr": "EVAP Tahliye Akışı Hatalı",
+    "title_en": "Evaporative Emission System Incorrect Purge Flow",
+    "description_tr": "Yakıt buharı tahliye sistemi akışı beklenen değerlerle uyuşmuyor.",
+    "description_en": "The evaporative emission purge flow does not match the expected values.",
+    "color": "orange"
+  },
+  "P0442": {
+    "title_tr": "EVAP Sistemi Küçük Kaçak",
+    "title_en": "Evaporative Emission System Small Leak Detected",
+    "description_tr": "Yakıt buharı sisteminde küçük bir kaçak algılandı.",
+    "description_en": "A small leak was detected in the evaporative emission system.",
+    "color": "orange"
+  },
+
+  "P0500": {
+    "title_tr": "Araç Hız Sensörü Arızası",
+    "title_en": "Vehicle Speed Sensor Malfunction",
+    "description_tr": "ECU araç hız sensöründen geçerli hız bilgisi alamıyor.",
+    "description_en": "The ECU is not receiving valid vehicle speed information.",
+    "color": "orange"
+  },
+  "P0501": {
+    "title_tr": "Araç Hız Sensörü Aralık / Performans Arızası",
+    "title_en": "Vehicle Speed Sensor Range / Performance",
+    "description_tr": "Araç hız sensörü sinyali beklenen çalışma aralığıyla uyuşmuyor.",
+    "description_en": "The vehicle speed sensor signal does not match the expected operating range.",
+    "color": "orange"
+  },
+  "P0502": {
+    "title_tr": "Araç Hız Sensörü Düşük Giriş Sinyali",
+    "title_en": "Vehicle Speed Sensor Low Input",
+    "description_tr": "Araç hız sensörü sinyal seviyesi beklenenden düşüktür.",
+    "description_en": "The vehicle speed sensor signal is lower than expected.",
+    "color": "orange"
+  },
+  "P0503": {
+    "title_tr": "Araç Hız Sensörü Kesintili / Yüksek Sinyal",
+    "title_en": "Vehicle Speed Sensor Intermittent / High Input",
+    "description_tr": "Araç hız sensörü sinyali kararsız veya beklenenden yüksektir.",
+    "description_en": "The vehicle speed sensor signal is intermittent, unstable or higher than expected.",
+    "color": "orange"
+  },
+
+  "P0505": {
+    "title_tr": "Rölanti Kontrol Sistemi Arızası",
+    "title_en": "Idle Control System Malfunction",
+    "description_tr": "ECU motor rölanti devrini istenen seviyede kontrol edemiyor.",
+    "description_en": "The ECU is unable to control engine idle speed at the requested level.",
+    "color": "orange"
+  },
+  "P0506": {
+    "title_tr": "Rölanti Devri Beklenenden Düşük",
+    "title_en": "Idle Speed Lower Than Expected",
+    "description_tr": "Motor rölanti devri ECU tarafından beklenen değerin altındadır.",
+    "description_en": "Engine idle speed is lower than the value expected by the ECU.",
+    "color": "orange"
+  },
+  "P0507": {
+    "title_tr": "Rölanti Devri Beklenenden Yüksek",
+    "title_en": "Idle Speed Higher Than Expected",
+    "description_tr": "Motor rölanti devri ECU tarafından beklenen değerin üzerindedir.",
+    "description_en": "Engine idle speed is higher than the value expected by the ECU.",
+    "color": "orange"
+  },
+
+  "P0560": {
+    "title_tr": "Sistem Voltajı Arızası",
+    "title_en": "System Voltage Malfunction",
+    "description_tr": "ECU elektrik sistemi voltajında genel bir problem algıladı.",
+    "description_en": "The ECU detected a general problem with system voltage.",
+    "color": "red"
+  },
+  "P0561": {
+    "title_tr": "Sistem Voltajı Kararsız",
+    "title_en": "System Voltage Unstable",
+    "description_tr": "Araç elektrik sistemi voltajı kararsız veya beklenen sınırların dışında değişiyor.",
+    "description_en": "The electrical system voltage is unstable or changing outside the expected limits.",
+    "color": "red"
+  },
+  "P0562": {
+    "title_tr": "Sistem Voltajı Düşük",
+    "title_en": "System Voltage Low",
+    "description_tr": "Araç elektrik sistemi veya akü voltajı ECU tarafından düşük olarak algılandı.",
+    "description_en": "The vehicle electrical system or battery voltage was detected as too low.",
+    "color": "red"
+  },
+  "P0563": {
+    "title_tr": "Sistem Voltajı Yüksek",
+    "title_en": "System Voltage High",
+    "description_tr": "Araç elektrik sistemi voltajı ECU tarafından beklenenden yüksek olarak algılandı.",
+    "description_en": "The vehicle electrical system voltage was detected as higher than expected.",
+    "color": "red"
+  }
+}

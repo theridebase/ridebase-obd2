@@ -1,0 +1,70 @@
+🏍️ Decode your motorcycle — connect via Bluetooth, read faults, and track live data in real time.
+
+Moto-Diag connects to your motorcycle through any ELM327 Bluetooth OBD-II adapter, giving you professional-grade diagnostics right from your phone. Know what's wrong before you head to the shop.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔧 CORE FEATURES
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔌 Bluetooth OBD-II Connection
+Pair with any ELM327-compatible adapter in seconds. No cables, no hassle.
+
+🛠️ DTC Fault Code Scanner
+Read trouble codes from your ECU, see plain-language descriptions and possible causes, then clear them once the issue is fixed.
+
+📊 Live Data Stream
+Monitor in real time:
+• Engine RPM
+• Vehicle speed
+• Engine temperature
+• Throttle position (TPS)
+• Battery voltage
+• Engine load
+• Intake air temperature
+• Manifold pressure
+• Ignition timing
+
+📈 Telemetry Charts
+Visualize RPM and speed as live rolling charts. Spot anomalies the moment they happen.
+
+⚡ 0–100 km/h Performance Test
+Measure your bike's real acceleration time. The timer starts automatically when you begin moving and stops at 100 km/h.
+
+🤖 AI Fault Analysis
+An on-device TensorFlow model analyzes detected fault codes and suggests likely causes and next steps — no internet required.
+
+🔊 Voice Assistant
+Get audible alerts for critical vehicle warnings so you can keep your eyes on the road.
+
+📄 PDF Diagnostic Report
+Export your session data as a formatted PDF — handy to bring along to your mechanic or keep for your own records.
+
+📤 Data Export & Sharing
+Export live data as JSON or share it instantly from the app.
+
+🌙 Dark / Light Theme
+Designed to look great in the garage and under the sun.
+
+🌐 English & Turkish Interface
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📦 REQUIREMENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• A motorcycle with an OBD-II port (most EFI bikes from 2000 onward)
+• An ELM327 Bluetooth OBD-II adapter (widely available online)
+• Android 5.0 or higher
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 WHY MOTO-DIAG?
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Moto-Diag is completely FREE. Check your bike's health yourself before every ride or service visit. Don't pay a mechanic just to read a fault code.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚠️ IMPORTANT NOTE
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+This app works with motorcycles that support the OBD-II protocol. Not all makes and models are covered. Your ELM327 adapter must support Bluetooth SPP (Serial Port Profile).
+
+Developer: Ridebase

@@ -1,0 +1,70 @@
+🏍️ Motosikletinizin sırrını çözün — Bluetooth ile anında bağlanın, arızaları okuyun, gerçek zamanlı verileri takip edin.
+
+Moto-Diag, ELM327 tabanlı Bluetooth OBD-II adaptörüyle motosikletinize bağlanarak profesyonel düzeyde tanılama yapmanızı sağlar. Pahalı servislere gitmeden önce ne olduğunu öğrenin.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔧 TEMEL ÖZELLİKLER
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔌 Bluetooth OBD-II Bağlantısı
+ELM327 uyumlu adaptörünüzle saniyeler içinde bağlanın. Kablo yok, komplikasyon yok.
+
+🛠️ DTC Hata Kodu Tarama
+Motor kontrol birimi (ECU) hata kodlarını okuyun. Her kod için açıklama ve olası nedenleri görün. Sorun çözüldüğünde kodları temizleyin.
+
+📊 Canlı Veri Akışı
+Gerçek zamanlı olarak takip edin:
+• Motor RPM
+• Araç hızı
+• Motor sıcaklığı
+• Gaz kelebeği konumu (TPS)
+• Akü voltajı
+• Motor yükü
+• Emme havası sıcaklığı
+• Manifold basıncı
+• Ateşleme zamanlaması
+
+📈 Telemetri Grafikleri
+RPM ve hız verilerini canlı grafiklerle görselleştirin. Motorunuzun performansını anında analiz edin.
+
+⚡ 0-100 km/h Performans Testi
+Motosikletinizin gerçek ivmelenme süresini ölçün. Test başlar, araç hareket ettiğinde timer otomatik çalışır.
+
+🤖 AI Arıza Analizi
+Yerleşik TensorFlow yapay zeka modeli, tespit edilen arıza kodlarını analiz ederek olası nedenleri ve çözüm önerilerini sunar.
+
+🔊 Sesli Asistan
+Kritik araç uyarılarını sesli olarak alın. Sürüş sırasında ekrana bakmadan bilgilenin.
+
+📄 PDF Rapor Oluşturma
+Tanılama sonuçlarını ve canlı verileri profesyonel PDF raporlarına dönüştürün. Servise götürürken hazır raporunuz olsun.
+
+📤 Veri Paylaşımı
+Tanılama verilerini JSON formatında dışa aktarın veya doğrudan paylaşın.
+
+🌙 Karanlık / Aydınlık Tema
+Hem gündüz hem gece kullanıma uygun temalar.
+
+🌐 Türkçe ve İngilizce Arayüz
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📦 GEREKSİNİMLER
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• OBD-II bağlantı portuna sahip motosiklet (2000+ model çoğu EFI motosiklet)
+• ELM327 Bluetooth OBD-II adaptörü (piyasada 100-300 TL arası bulunabilir)
+• Android 5.0 veya üzeri
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 NEDEN MOTO-DIAG?
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Moto-Diag tamamen ÜCRETSİZ. Servis öncesi veya bakım takibinde motosikletinizin sağlığını kendiniz kontrol edin. Basit bir hata kodu için gereksiz yere servise para bırakmayın.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚠️ ÖNEMLİ NOT
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Bu uygulama, OBD-II protokolünü destekleyen motosikletlerle çalışır. Tüm motosiklet markaları ve modelleri desteklenmeyebilir. ELM327 adaptörünün Bluetooth SPP (Serial Port Profile) desteklemesi gerekmektedir.
+
+Geliştirici: Ridebase
