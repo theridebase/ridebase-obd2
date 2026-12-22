@@ -9,13 +9,13 @@ Moto-Diag connects to a motorcycle through an ELM327 Bluetooth OBD-II adapter an
 
 <p align="center">
   <img src="screenshots/dashboard.png" alt="Dashboard" width="250" />
-  <img src="screenshots/live_data.png" alt="Live Data" width="250" />
-  <img src="screenshots/ai_analysis.png" alt="AI Fault Analysis" width="250" />
+  <img src="screenshots/diagnostics.png" alt="DTC Diagnostics" width="250" />
+  <img src="screenshots/live_data.png" alt="Live Data Stream" width="250" />
 </p>
 
 <p align="center">
-  <img src="screenshots/connection.png" alt="Connection & Simulation Mode" width="250" />
-  <img src="screenshots/diagnostics.png" alt="DTC Diagnostics" width="250" />
+  <img src="screenshots/telemetry.png" alt="Telemetry Charts" width="250" />
+  <img src="screenshots/ai_analysis.png" alt="Predictive Maintenance & AI Analysis" width="250" />
   <img src="screenshots/garage.png" alt="Garage & Settings" width="250" />
 </p>
 
@@ -198,7 +198,7 @@ Store listing texts, screenshot guide and the release checklist are under `store
 
 ## 👨‍💻 Developer
 
-Developed by [Hasan Can Kula](https://github.com/hasancan2004) during his software development internship at Ridebase.
+Developed by [Hasan Can Kula](https://github.com/hasancan2004) during his software development internship at [Ridebase](https://theridebase.com/en).
 
 ---
 
